@@ -1,4 +1,4 @@
-# Copel-AMR Dataset ([Website](https://web.inf.ufpr.br/vri/databases/copel-amr/))
+# Copel-AMR Dataset
 
 This dataset, called **Copel-AMR**, contains 12,500 meter images acquired in the field by the employees of the Energy Company of Paraná (Copel), which directly serves more than 4 million consuming units, across 395 cities and 1,113 locations (i.e., districts, villages and settlements), located in the Brazilian state of Paraná. It was introduced in our paper [[PDF]](./pdfs/laroca2021towards.pdf).
 
